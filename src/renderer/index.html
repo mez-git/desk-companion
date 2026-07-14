@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Vite/React need unsafe-inline + unsafe-eval in dev; without this the window stays blank white -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' ws: wss: http://localhost:* http://127.0.0.1:* blob: data: https:; worker-src 'self' blob:; media-src 'self' blob: data:; font-src 'self' data:;"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desk Companion</title>
+  </head>
+  <body>
+    <div id="root">Loading…</div>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>
